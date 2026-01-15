@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chúc Mừng Năm Mới Bính Ngọ 2026</title>
+  <meta name="description" content="Chúc Mừng Năm Mới Bính Ngọ 2026 — An Khang, Thịnh Vượng, Gia đình sum vầy. Giao diện tối tối ưu cho web và GitHub Pages." />
+  <meta name="theme-color" content="#0e0e0e" />
+
+  <!-- Preconnect & Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Simple inline SVG favicon for zero extra request -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23b71c1c'/%3E%3Ctext x='50' y='58' font-size='42' text-anchor='middle' fill='%23fffaf0' font-family='Playfair,serif'%3E♪%3C/text%3E%3C/svg%3E" />
+
+  <style>
+    :root{
+      --red:#b71c1c;
+      --gold:#fbc02d;
+      --dark:#0e0e0e;
+      --light:#fffaf0;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:Inter, sans-serif;
+      background:linear-gradient(180deg,#1b1b1b,#000);
+      color:var(--light);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    /* HERO */
+    .hero{
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:40px 20px;
+      background:
+        radial-gradient(circle at top,var(--red),transparent 60%);
+    }
+    .hero h1{
+      font-family:Playfair Display,serif;
+      font-size:clamp(2.2rem,5vw,4rem);
+      color:var(--gold);
+      text-shadow:0 0 25px rgba(251,192,45,.6);
+    }
+    .hero p{
+      max-width:650px;
+      margin:20px 0;
+      font-size:1.1rem;
+      opacity:.95;
+      line-height:1.45;
+    }
+    .hero a{
+      margin-top:25px;
+      padding:14px 36px;
+      border-radius:40px;
+      background:linear-gradient(135deg,var(--gold),#ff9800);
+      color:#000;
+      font-weight:600;
+      text-decoration:none;
+      box-shadow:0 12px 30px rgba(251,192,45,.45);
+      transition:.25s transform, .25s box-shadow;
+    }
+    .hero a:hover{transform:translateY(-3px)}
+
+    /* SECTION */
+    section{
+      padding:90px 20px;
+      max-width:1100px;
+      margin:auto;
+    }
+    .section-title{
+      text-align:center;
+      font-family:Playfair Display,serif;
+      font-size:2.3rem;
+      color:var(--gold);
+      margin-bottom:55px;
+    }
+
+    /* CARDS */
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:30px;
+    }
+    .card{
+      background:rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.08);
+      padding:28px;
+      border-radius:18px;
+      backdrop-filter:blur(10px);
+      transition:.35s transform, .35s box-shadow;
+    }
+    .card:hover{
+      transform:translateY(-8px);
+      box-shadow:0 18px 36px rgba(0,0,0,.55);
+    }
+    .card h3{
+      color:var(--gold);
+      margin-bottom:12px;
+    }
+
+    /* FOOD */
+    #am-thuc{
+      background:linear-gradient(180deg,transparent,#111);
+    }
+    .food-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:28px;
+    }
+    .food-card{
+      position:relative;
+      border-radius:18px;
+      overflow:hidden;
+      background:#000;
+      box-shadow:0 16px 36px rgba(0,0,0,.6);
+      transition:.45s;
+    }
+    .food-card img{
+      width:100%;
+      height:320px;
+      object-fit:cover;
+      transition:.6s transform;
+      display:block;
+    }
+    .food-card:hover img{
+      transform:scale(1.06);
+    }
+    .food-info{
+      position:absolute;
+      bottom:0;
+      left:0;
+      right:0;
+      padding:18px;
+      background:linear-gradient(0deg,rgba(0,0,0,.85),transparent);
+    }
+    .food-info h3{
+      color:var(--gold);
+      font-size:1.25rem;
+      margin-bottom:6px;
+    }
+    .food-info p{
+      font-size:.95rem;
+      opacity:.95;
+    }
+
+    /* FOOTER + CANVAS */
+    .footer{
+      position:relative;
+      height:80vh;
+      min-height:460px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      overflow:hidden;
+      padding:40px 20px;
+    }
+    .footer h2{
+      font-family:Playfair Display,serif;
+      font-size:clamp(2rem,4vw,3.5rem);
+      color:var(--gold);
+      z-index:2;
+    }
+    .footer p{
+      margin-top:12px;
+      font-size:1.05rem;
+      z-index:2;
+      opacity:.95;
+    }
+    canvas{
+      position:absolute;
+      inset:0;
+      z-index:1;
+      pointer-events:none;
+      width:100%;
+      height:100%;
+      display:block;
+    }
+
+    /* Respect user's reduced motion preference */
+    @media (prefers-reduced-motion: reduce) {
+      * { scroll-behavior: auto; }
+      .food-card img, .card, .food-card { transition: none !important; }
+      canvas { display:none !important; }
+    }
+
+    /* small screens */
+    @media (max-width:520px){
+      .hero p{font-size:1rem}
+      .food-card img{height:220px}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero" role="banner">
+    <h1>Chúc Mừng Năm Mới<br>Bính Ngọ 2026</h1>
+    <p>An Khang – Thịnh Vượng – Khởi đầu mạnh mẽ<br>Một năm mới rực rỡ và thành công.</p>
+    <a href="#chuc" aria-label="Gửi Lời Chúc">Gửi Lời Chúc ✨</a>
+  </header>
+
+  <!-- LỜI CHÚC -->
+  <main>
+    <section id="chuc" aria-labelledby="title-chuc">
+      <div id="title-chuc" class="section-title">Lời Chúc Năm Mới</div>
+      <div class="cards">
+        <article class="card" aria-labelledby="suckhoe-title">
+          <h3 id="suckhoe-title">Sức Khỏe</h3>
+          <p>Chúc một năm dồi dào sức khỏe, tinh thần mạnh mẽ, mọi việc hanh thông.</p>
+        </article>
+        <article class="card" aria-labelledby="tailoc-title">
+          <h3 id="tailoc-title">Tài Lộc</h3>
+          <p>Tài lộc sung túc, sự nghiệp thăng hoa, cơ hội rộng mở.</p>
+        </article>
+        <article class="card" aria-labelledby="giadinh-title">
+          <h3 id="giadinh-title">Gia Đình</h3>
+          <p>Gia đình sum vầy, bình an, trọn vẹn yêu thương.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ẨM THỰC -->
+    <section id="am-thuc" aria-labelledby="title-amthuc">
+      <div id="title-amthuc" class="section-title">Ẩm Thực Tết Truyền Thống</div>
+      <div class="food-grid">
+        <figure class="food-card">
+          <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1604909053051-6f36b9c6f8c6?w=1200&auto=format&q=60" alt="Bánh chưng" />
+          <figcaption class="food-info">
+            <h3>Bánh Chưng</h3>
+            <p>Biểu tượng đất trời, sum vầy và lòng biết ơn tổ tiên.</p>
+          </figcaption>
+        </figure>
+        <figure class="food-card">
+          <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1608452954515-7d6b8f1db6ae?w=1200&auto=format&q=60" alt="Thịt kho trứng" />
+          <figcaption class="food-info">
+            <h3>Thịt Kho Trứng</h3>
+            <p>Món ăn gắn liền với sự đoàn viên ngày Tết.</p>
+          </figcaption>
+        </figure>
+        <figure class="food-card">
+          <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1617093727343-374698b1b08d?w=1200&auto=format&q=60" alt="Dưa hành" />
+          <figcaption class="food-info">
+            <h3>Dưa Hành</h3>
+            <p>Vị chua nhẹ cân bằng, khởi đầu hanh thông.</p>
+          </figcaption>
+        </figure>
+        <figure class="food-card">
+          <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1643275075839-2f4b6b2b5d66?w=1200&auto=format&q=60" alt="Mứt Tết" />
+          <figcaption class="food-info">
+            <h3>Mứt Tết</h3>
+            <p>Ngọt ngào – rực rỡ – sung túc đầu xuân.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- PHÁO HOA -->
+  <footer class="footer" role="contentinfo">
+    <h2>✨ Chúc Mừng Năm Mới 2026 ✨</h2>
+    <p>An Khang – Thịnh Vượng – Vạn Sự Như Ý</p>
+    <canvas id="canvas" aria-hidden="true"></canvas>
+  </footer>
+
+  <script>
+    // Canvas fireworks optimized for performance & reduced-motion
+    (function(){
+      const canvas = document.getElementById('canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d', { alpha: true });
+      let w = 0, h = 0;
+      let particles = [];
+      let isVisible = true;
+      const MAX_PARTICLES = 800; // cap total particles
+      const PREFERS_REDUCED = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (PREFERS_REDUCED) {
+        // Hide canvas entirely if user requested reduced motion
+        canvas.style.display = 'none';
+        return;
+      }
+
+      // devicePixelRatio scaling (cap to 2 for memory)
+      function setSize(){
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        w = Math.floor(window.innerWidth);
+        h = Math.floor(window.innerHeight);
+        canvas.style.width = w + 'px';
+        canvas.style.height = h + 'px';
+        canvas.width = Math.floor(w * dpr);
+        canvas.height = Math.floor(h * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      // Debounce resize to avoid thrashing
+      let resizeTimeout = null;
+      function onResize(){
+        clearTimeout(resizeTimeout);
+        resizeTimeout = setTimeout(setSize, 120);
+      }
+      window.addEventListener('resize', onResize, { passive: true });
+      setSize();
+
+      // Only animate when footer (canvas) is visible to save CPU
+      try {
+        const observer = new IntersectionObserver(entries => {
+          entries.forEach(e => {
+            isVisible = e.isIntersecting;
+            if (isVisible && !animating) {
+              animating = true;
+              requestAnimationFrame(animate);
+            }
+          });
+        }, { root: null, threshold: 0.02 });
+        observer.observe(canvas);
+      } catch (e) {
+        // If IntersectionObserver not supported, keep animating
+        isVisible = true;
+      }
+
+      // Firework generator tuned by viewport size
+      function firework(){
+        const count = 40 + Math.floor(Math.random() * 40);
+        const x = Math.random() * w;
+        const y = Math.random() * (h * 0.5);
+        for (let i = 0; i < count; i++){
+          particles.push({
+            x, y,
+            vx: (Math.random() - 0.5) * (3 + Math.random()*6),
+            vy: (Math.random() - 0.5) * (3 + Math.random()*6),
+            life: 50 + Math.floor(Math.random()*40),
+            c: `hsl(${Math.random()*360}, 90%, ${50 + Math.random()*10}%)`,
+            size: 1 + Math.random()*2
+          });
+        }
+        // cap particle array
+        if (particles.length > MAX_PARTICLES) {
+          particles.splice(0, particles.length - MAX_PARTICLES);
+        }
+      }
+
+      // Animation
+      let animating = true;
+      let lastTick = performance.now();
+      function animate(now) {
+        if (!isVisible) {
+          // pause but keep a light heartbeat to resume when visible
+          animating = false;
+          setTimeout(()=> {
+            if (!animating && isVisible) { animating = true; requestAnimationFrame(animate); }
+          }, 800);
+          return;
+        }
+        const delta = now - lastTick;
+        lastTick = now;
+
+        ctx.clearRect(0, 0, w, h);
+
+        // Occasionally launch a firework — chance influenced by delta/time
+        if (Math.random() < 0.035) firework();
+
+        // Draw particles
+        for (let i = particles.length - 1; i >= 0; i--) {
+          const p = particles[i];
+          p.life -= 1;
+          p.x += p.vx * (delta / 16.67);
+          p.y += p.vy * (delta / 16.67) + 0.03 * (delta / 16.67); // slight gravity
+          // fade out
+          const alpha = Math.max(p.life / 80, 0);
+          ctx.globalAlpha = alpha;
+          ctx.fillStyle = p.c;
+          ctx.fillRect(p.x, p.y, p.size, p.size);
+          if (p.life <= 0) particles.splice(i, 1);
+        }
+        ctx.globalAlpha = 1;
+
+        if (animating) requestAnimationFrame(animate);
+      }
+
+      // Start animation loop
+      requestAnimationFrame(animate);
+    })();
+  </script>
+
+</body>
+</html>
